@@ -1,0 +1,20 @@
+# build output
+/bin/
+
+# secrets and local notes
+.env
+*.local.md
+
+# databases and generator state
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.checkpoint
+
+# large input data (test fixtures go to testdata/, which is tracked)
+/data/
+
+# tooling
+coverage.out
+.vscode/
